@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIV TOURS-Votre agence de voyage N°1 en CIV</title>
+
+    <!--Lien bootstrap Version 5-->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!--Lien vers CSS-->
+    <link rel="stylesheet" href="./Style.css">
+    
+    <!-- Pour les icônes -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    
+    <!-- Police Google (BONUS : typographie soignée) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    
+    <!--Lien Awesome pour ajouter des images-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+
+</head>
+<body>
+        <!-- La barre de navigation -->
+    <nav class="Barre navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <!-- Nom du restaurant à gauche -->
+            <a class="navbar-brand d-flex align-items-center gap-2">
+                <img src="Images/Logo final.png" width="150 px" height="px-2"></i> 
+                <!--CIV TOURS-->
+            </a>
+            <!-- Bouton burger pour responsive -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+    
+            <!-- Éléments de navigation à droite -->
+            <div class="collapse navbar-collapse navbar-custom" id="menu">
+            <ul class="navbar-nav mb-2 mb-lg-0 ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="#Destination">Destinations</a></li>
+                <li class="nav-item"><a class="nav-link" href="#Circuit">Circuits</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary ms-lg-3">Nous contacter</a>
+            </div>
+        </div>
+    </nav>
+    </nav>
+
+        <!-- Section hero -->
+    <header class="hero mt-4">
+        <h1> Sublime Côte d'Ivoire : Vivez une immersion culturelle unique.</h1> 
+        <p>Circuits authentiques, guides locaux et séjours sur-mesure pour découvrir l'âme du pays de l'hospitalité. </p>
+        <a href="#Circuit" class="btn btn-primary ms-lg-3">Découvrir nos circuits</a>
+    </header>
+
+        <!-- Nos destinations en utilisant les cartes -->
+    <section id="Destination" class="py-5">
+    <div class="container py-4">
+        <div class="text-center mb-5">
+            <h2 class="mb-2">Nos destinations</h2>
+            <p class="text-secondary">Des traditions séculaires aux plages de rêve, choisissez votre prochain coup de cœur.
+            </p>
+        </div>
+
+    <div class="row">
+        <div class="col-sm-4 mb-3 mb-sm-0">
+            <div class="card card-hover h-100">
+                <div class="card-body text-center">
+                    <img src="Images/carte1.jpg" alt="" height="300px" width="100%">
+                    <h5 class="card-title">Grand-Bassam & Assinie : L'Échappée Belle entre Histoire et Plages</h5>
+                    <p class="card-text">Entre patrimoine de l'UNESCO et lagunes paradisiaques.</p>
+                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalGrandBassam">En
+                        savoir plus</button>
+                </div>
+            </div>
+        </div>
+
+    <div class="modal fade" id="modalGrandBassam" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Détails de la destination</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                </div>
+                <div class="modal-body">
+                        Découvrez Grand-Bassam et Assinie, deux joyaux du littoral ivoirien. Commencez votre aventure à Grand-Bassam, ville historique classée au patrimoine mondial de l'UNESCO, avec son quartier colonial, ses musées et ses plages. 
+                        Poursuivez votre escapade à Assinie, célèbre pour son lagon paisible, ses plages de sable fin et ses activités nautiques. Entre détente, découverte culturelle et paysages exceptionnels, cette destination vous promet une expérience inoubliable.
+                    <ul class="mb-3">
+                            <li><strong>Durée recommandée :</strong> 1 à 2 jours.</li>
+                            <li><strong>Activités :</strong>  visite du quartier colonial, musée, promenade en bateau sur le lagon, plage, jet-ski, pêche, dégustation de fruits de mer.</li>
+                            <li><strong>Meilleure période :</strong> toute l'année, avec une préférence pour la saison sèche.</li>
+                        </ul>   
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Fermer</button>
+                    <a href="#contact" class="btn btn-primary" data-bs-dismiss="modal">Réservez dès maintenant</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <div class="col-sm-4">
+            <div class="card card-hover h-100">
+                <div class="card-body text-center">
+                    <img src="Images/carte2.jpg" alt="" height="300px" width="100%">
+                    <h5 class="card-title">Yamoussoukro : La Cité des Grands Monuments</h5>
+                    <p class="card-text"> L'émotion face à la démesure et à l'histoire moderne.</p>
+                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalYamoussoukro">En
+                        savoir plus</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="modalYamoussoukro" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Détails de la destination</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                </div>
+                <div class="modal-body">
+                        Découvrez le meilleur d'Abidjan et de Yamoussoukro au cours d'un voyage mêlant modernité, histoire et patrimoine.
+                        Commencez par explorer Abidjan, la vibrante capitale économique, avec ses quartiers emblématiques, ses espaces
+                        lagunaires et son ambiance cosmonopolite.
+                        Poursuivez votre découverte à Yamoussoukro, la capitale politique de la Côte d'Ivoire.
+                        Visitez la majestueuse Basilique Notre-Dame de la Paix, l'une des plus grandes au monde, découvrez le Palais
+                        présidentiel et son célèbre lac aux crocodiles, puis admirez les larges avenues et les monuments qui font la renommée de
+                        la ville.
+                        Une destination idéale pour les passionnés d'histoire, d'architecture et de culture.
+                        <ul class="mb-3">
+                            <li><strong>Durée recommandée :</strong> 2 à 3 jours</li>
+                            <li><strong>Activités :</strong> visite de la forêt du Banco; Plateau; visite de la Basilique; lac aux caïmans</li>
+                            <li><strong>Meilleure période :</strong> Toute l'année avec une préférence pour la saison sèche </li>
+                        </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Fermer</button>
+                    <a href="#contact" class="btn btn-primary" data-bs-dismiss="modal">Réservez dès maintenant</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <div class="col-sm-4">
+            <div class="card card-hover h-100">
+                <div class="card-body text-center">
+                    <img src="Images/carte3.jfif" alt="" height="300px" width="100%">
+                    <h5 class="card-title">L'Ouest Mystique et Nature</h5>
+                    <p class="card-text"> Une immersion sauvage au cœur des traditions vivantes.</p>
+                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalOuestMystique">En
+                        savoir plus</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    
+    <div class="modal fade" id="modalOuestMystique" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Détails de la destination</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+                </div>
+                <div class="modal-body">
+                        Prenez de la hauteur dans la ville aux 18 montagnes. Paradis des randonneurs et des amoureux de nature brute, la région de Man vous ouvre les portes de ses forêts sacrées. 
+                        Traversez ses mythiques ponts de lianes et vibrez au rythme des spectaculaires danses traditionnelles sur échasses.
+                        <ul class="mb-3">
+                            <li><strong>Durée recommandée :</strong> 2 à 3 jours</li>
+                            <li><strong>Activités :</strong> randonnée; visite des cascades; ponts de lianes; découverte culturelle</li>
+                            <li><strong>Meilleure période :</strong> novembre à avril</li>
+                        </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Fermer</button>
+                    <a href="#contact" class="btn btn-primary" data-bs-dismiss="modal">Réservez dès maintenant</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+            <!-- Nos circuits en utilisant les accordéons -->
+    <section>
+        <div id="Circuit" class="containerAccordeon container py-4">
+        <div class="text-center mb-5">
+            <h2 class="mb-2">Nos circuits de voyage</h2>
+            <p class="text-secondary">Des circuits uniques conçus pour vous : sélectionnez la Côte d'Ivoire qui vous ressemble.
+            </p>
+        </div>
+        <!-- 1er accordéon -->
+        <div class="accordion" id="accordionAssinie">
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAssinie"
+                aria-expanded="false" aria-controls="collapseOne">
+                De la Pierre Blanche aux Cocotiers : L'Échappée Plein Sud
+            </button>
+        </h2>
+        <div id="collapseAssinie" class="accordion-collapse collapse" data-bs-parent="#accordionAssinie">
+            <div class="accordion-body">
+                <h3>Abidjan & la Côte Sud : Pour le balnéaire et la modernité (Assinie, Grand-Bassam).</h3>
+                
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d254304.95554452235!2d-3.703561960945498!3d5.181410795233209!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e6!4m5!1s0xfc1f808ca98fad9%3A0x361353be4879393c!2sGrand-Bassam!3m2!1d5.2103072!2d-3.7549647999999998!4m5!1s0xfc2773a8d0a12bb%3A0x99695502cb9c70bb!2sAssinie!3m2!1d5.1398055!2d-3.3237824!5e0!3m2!1sfr!2sci!4v1782471045923!5m2!1sfr!2sci"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                <h6 class="mt-4">Étape 1 : Grand-Bassam, l'âme historique</h6>
+                <p class="mb-3">
+                    La côte sud-est ivoirienne dévoile un itinéraire d'exception qui vous plonge dans un contraste
+                    saisissant : l'histoire coloniale de Grand-Bassam et le paradis balnéaire moderne d'Assinie.
+                    Situées à respectivement 45 minutes et 1h30 d'Abidjan, ces deux escales offrent une évasion parfaite
+                    où l'histoire prestigieuse se mêle à la douceur de vivre contemporaine.
+                    Entre Grand-Bassam, joyau historique classé à l'UNESCO aux vestiges coloniaux et au riche artisanat,
+                    et Assinie, station chic bordée par sa lagune et son embouchure sauvage,
+                    cette région offre un condensé unique de culture, de nature et de détente. Découvrez les sites
+                    emblématiques qui ont jalonné ce voyage mémorable.
+                </p>
+
+                <div class="image-container col-md-12 mb-4">
+                    <img src="Images/Quartier-France.jfif" alt="image" class="img-fluid">
+                    <img src="Images/Quartier-France3.jpg" alt="image" class="img-fluid">
+                </div>
+
+                <p class="mb-3">
+                    Surnommée tout simplement Bassam, la cité ne préside plus aux destinées de la Côte d’Ivoire depuis
+                    bien longtemps. Pourtant, elle garde intactes les traces de sa grandeur d'antan. Première capitale officielle du
+                    pays de 1893 à 1900, Bassam reste pour toujours le cœur historique de la nation.
+                </p>
+
+                <p class="mb-3">
+                    Véritable décor de cinéma à ciel ouvert, le Quartier France vous invite à la flânerie.
+                    Promenez-vous parmi ses édifices coloniaux du XIXe siècle, où la nature reprend parfois ses droits
+                    sur la pierre blanche, créant une atmosphère unique et nostalgique.
+                    Voici les sites incontournables à visiter lors de votre passage :
+                </p>
+                <ul class="mb-3">
+                    <li>Le Musée National du Costume : Installé dans l'ancien palais du gouverneur, ce musée est une mine
+                        d'or pour comprendre la richesse et la diversité des peuples ivoiriens à travers leurs parures
+                        traditionnelles.</li>
+                    <li>Le Centre des Artisans : C'est le spot parfait pour chiner et ramener des souvenirs authentiques. On
+                        y admire en direct le savoir-faire des tisserands de pagnes, des potiers et des peintres locaux.</li>
+                </ul>
+
+                <h6 class="mt-4">Étape 2 : Assinie, le paradis balnéaire</h6>
+                <div class="image-container col-md-12 mb-4">
+                    <img src="Images/Assinie2.webp" alt="image" class="img-fluid">
+                    <img src="Images/Assinie1.jfif" alt="image" class="img-fluid">
+                </div>
+
+                <p class="mb-3">
+                    Cet itinéraire entre Grand-Bassam et Assinie est bien plus qu'une simple escapade : c'est un condensé
+                    vibrant de ce que la Côte d'Ivoire a de plus beau à offrir.
+                    En l'espace de quelques jours, vous passez de la nostalgie poétique d'une ancienne capitale
+                    coloniale classée à l'UNESCO à la douceur de vivre exclusive d'un paradis tropical.
+                    C’est le voyage parfait pour nourrir son esprit d'histoire et recharger ses batteries au bruit des
+                    vagues. Pour réussir votre road trip, n'oubliez pas d'emporter votre appareil photo, de prévoir un
+                    budget pour l'artisanat local et surtout, de prendre votre temps.
+                    Que vous soyez féru de culture ou adepte du farniente les pieds dans l'eau, la côte sud-est saura
+                    vous charmer.
+                    Alors, qu'attendez-vous pour planifier votre prochain week-end hors d'Abidjan ?
+                </p>
+
+                <div class="text-center my-4">
+                    <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalGrandBassam"> 
+                        Plus de détails
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            <!-- 2ème accordéon -->
+<div class="accordion" id="accordionYakro">
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseYakro"
+                aria-expanded="false" aria-controls="collapseTwo">
+                Yamoussoukro : Terre de géants et de mystères
+            </button>
+        </h2>
+        <div id="collapseYakro" class="accordion-collapse collapse" data-bs-parent="#accordionYakro">
+            <div class="accordion-body">
+                <h3>Yamoussoukro : Entre foi, grandeur et traditions</h3>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d2031660.0241032704!2d-4.950038165552409!3d5.9828980455552685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e6!4m5!1s0xfc1ea5311959121%3A0x3fe70ddce19221a6!2sAbidjan!3m2!1d5.3252258!2d-4.019603!4m5!1s0xfb8913a41c945f7%3A0x21701f1a1623eede!2sYamoussoukro!3m2!1d6.816274099999999!2d-5.2743629!5e0!3m2!1sfr!2sci!4v1782478831172!5m2!1sfr!2sci"
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                
+                <p class="mb-3">
+                    Voyager, c'est s'ouvrir à l'inattendu. Située à seulement 235 km d'Abidjan, soit un trajet rapide de
+                    moins de 3 heures de route, Yamoussoukro vous propose une évasion totale entre démesure
+                    architecturale et secrets bien gardés. Nous avons exploré pour vous deux sites légendaires qui transforment ce court voyage en une expérience inoubliable.
+                </p>
+
+                <h6 class="mt-4">Étape 1 : La Basilique Notre-Dame de la Paix : Un géant de lumière</h6>
+                <div class="container">
+                    <div class="row">
+                        <div class="video-container col-md-5 text-center mb-4">
+                            <iframe width="100%" height="310" src="Images/video-basilique.mp4" frameborder="0"
+                                allowfullscreen></iframe>
+                        </div>
+
+                        <div class="paragraph-container col-md-7 align-self-center">
+                            <h6>Un chef-d’œuvre absolu au cœur de la savane.</h6>
+                            <p class="mb-3">
+                                Laissez-vous envoûter par le plus grand édifice religieux au monde, inscrit au Guinness des records. 
+                                Haute de 158 mètres et inspirée de Saint-Pierre de Rome, cette œuvre monumentale saisit le visiteur par son immense esplanade en marbre pur et la symétrie parfaite de ses 84 colonnes géantes. 
+                                Financé par Félix Houphouët-Boigny et consacré par le Pape Jean-Paul II en 1990, ce trésor national est un vibrant symbole de paix universelle qui accueille les voyageurs du monde entier.
+                            </p>
+
+                            <h6>Une féerie de lumière unique au monde.</h6>
+                            <p class="mb-3">
+                                Poussez les portes de la nef et laissez-vous captiver par la plus grande surface de vitraux artisanaux de la planète : 
+                                7 400 m² de chefs-d’œuvre colorés qui inondent l'espace d'une clarté féerique. 
+                                Conçu pour accueillir des milliers de fidèles dans un confort absolu, cet intérieur climatisé abrite un secret historique unique : 
+                                un vitrail exceptionnel où Félix Houphouët-Boigny est immortalisé aux côtés des apôtres. 
+                                Une visite immersive inoubliable.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <h6 class="mt-4">Étape 2 : Le Lac aux Caïmans Sacrés : L'âme de la tradition</h6>
+                <div class="image-container col-md-12 mb-4">
+                    <img src="Images/lac2.jfif" alt="image" class="img-fluid">
+                    <img src="Images/lac1.avif" alt="image" class="img-fluid">
+                </div>
+
+                <h6>Un face-à-face frissonnant avec les gardiens de l'histoire</h6>
+                <p class="mb-3">
+                    Frissonnez face aux gardiens légendaires de la mémoire locale. Juste devant l'imposant palais présidentiel, s’étend le célèbre Lac aux caïmans sacrés, un lieu mystique où le temps semble s'être arrêté.
+                    Ce plan d'eau abrite de gigantesques crocodiles du Nil, introduits dans les années 1970 par le président Félix Houphouët-Boigny pour symboliser la puissance, la vigilance et la protection de la cité.
+                    Assister au rituel immanquable de leur repas quotidien, orchestré par des gardiens passionnés, est une expérience spectaculaire qui retient le souffle de chaque visiteur.
+                    Voir ces colosses de plusieurs mètres émerger des eaux calmes au son des appels traditionnels crée un instant de pure adrénaline que vous n'oublierez jamais.
+                </p>
+
+                <h6>Le lien vivant entre modernité et croyances ancestrales</h6>
+                <p class="mb-3">
+                    Bien plus qu'une simple attraction touristique, ce lac incarne l'âme et l'identité de Yamoussoukro,
+                    traçant un pont fascinant entre le développement urbain et les traditions de l'ethnie Baoulé.
+                    Pour la communauté locale, ces reptiles sacrés possèdent une dimension spirituelle profonde et sont
+                    considérés comme les protecteurs invisibles de la terre.
+                    Les observer évoluer paisiblement à quelques pas des boulevards modernes de la capitale offre un
+                    contraste saisissant, presque irréel. En intégrant cette étape à votre voyage,
+                    vous plongez directement dans les secrets mystiques de la région pour comprendre comment l'histoire
+                    moderne de la Côte d'Ivoire s'est bâtie sur le respect des forces sacrées de la nature.
+                </p>
+            </div>
+            <!-- Bouton "Plus de détails" centré avec padding -->
+            <div class="text-center my-4">
+                <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalYamoussoukro"> 
+                    Plus de détails
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+            <!-- 3ème accordéon -->
+<div class="accordion" id="accordionMan">
+    <div class="accordion-item">
+        <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseMan" aria-expanded="false" aria-controls="collapseThree">
+                Man : Sauvage et vertigineuse
+            </button>
+        </h2>
+        <div id="collapseMan" class="accordion-collapse collapse" data-bs-parent="#accordionMan">
+            <div class="accordion-body">
+                <h3>Au cœur des 18 Montagnes : Là où la terre touche les esprits</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d31780.074287412455!2d-4.031799455218688!3d5.338934886800178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e6!4m5!1s0xfc1ea5311959121%3A0x3fe70ddce19221a6!2sAbidjan!3m2!1d5.3252258!2d-4.019603!4m5!1s0xfc1eb001b244e45%3A0x14c4b4108233e75e!2sMan%2C%209X3X%2B487%2C%20Bd%20des%20Martyrs%2C%20Abidjan!3m2!1d5.3536!2d-4.0012!5e0!3m2!1sfr!2sci!4v1782510025216!5m2!1sfr!2sci" 
+                    width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                
+                <p class="mb-3">
+                    Préparez-vous à vivre le grand contraste ivoirien. Ce circuit exclusif vous fait voyager de l'effervescence moderne d'Abidjan jusqu'au cœur sauvage de l'Ouest, à Man, la ville aux 18 montagnes. 
+                    En chemin, vous traverserez l'histoire et la culture d'une Côte d'Ivoire authentique.
+                </p>
+                <p class="mb-3"> 
+                    La route vous mènera vers les sommets brumeux de Man. Là-bas, la nature reprend ses droits : vous irez vous rafraîchir au pied de la célèbre Cascade naturelle, 
+                    vous défierez le vertige en traversant les légendaires ponts de lianes sacrés, 
+                    et vous irez à la rencontre du peuple Yacouba pour vibrer devant les spectaculaires danses traditionnelles sur échasses. 
+                    Un road-trip mémorable entre modernité, grandeur et traditions secrètes.
+                </p>
+                
+                <div class="container col-md-8 mb-4">
+                    <img src="Images/Man1.jpg" alt="image" class="img-fluid" width="800" height="400">
+                </div>
+                
+                <h6 class="mt-4">Un joyau de nature brute et de fraîcheur</h6>
+                <p class="mb-3">
+                    Nichée au creux d'un cirque de pics verdoyants souvent enveloppés d'une brume poétique, Man est le paradis incontournable du tourisme vert en Côte d'Ivoire. 
+                    Le site émerveille d'abord par sa nature spectaculaire, à commencer par le mont Tonkoui et le mont Dent de Man, qui offrent des panoramas vertigineux à couper le souffle. 
+                    Au détour des sentiers de randonnée, les voyageurs découvrent la célèbre cascade naturelle, un havre de fraîcheur préservé où l'eau pure s'écoule au milieu d'une forêt luxuriante, offrant une halte hors du temps et une déconnexion totale.
+                </p>
+                
+                <h6 class="mt-4">Le sanctuaire des traditions et des ponts sacrés</h6>
+                <p class="mb-3">
+                    Au-delà de ses paysages, la magie de Man réside dans son patrimoine culturel unique et ses mystères vivants. 
+                    C'est ici que l'on peut défier le vide en traversant les légendaires ponts de lianes, des chefs-d'œuvre d'architecture végétale tissés en une seule nuit par les initiés, sans aucun clou ni corde moderne. 
+                    Le voyage s'imprègne de mysticisme lors des rencontres avec le peuple Dan (Yacouba), où le son des tam-tams accompagne les spectaculaires danses traditionnelles sur échasses, 
+                    exécutées par des danseurs masqués qui semblent léviter au-dessus des spectateurs.
+                </p>
+            </div>
+            <!-- Bouton "Plus de détails" centré avec padding -->
+            <div class="text-center my-4">
+                <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalOuestMystique"> 
+                    Plus de détails
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+
+    </section>
+
+        <!-- Formulaire de contact -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-7">
+                    <div class="text-center mb-4">
+                        <h2 class="mb-2">Contactez-nous</h2>
+                        <p class="text-secondary">Dites nous votre circuit préféré, nous vous répondons sous 24h.</p>
+                    </div>
+    
+                    <!-- Alerte de succès (cachée par défaut grâce à la classe d-none) -->
+                    <div id="alerteSucces" class="alert alert-success d-none" role="alert">
+                        <i class="bi bi-check-circle-fill"></i>
+                        Merci ! Votre message a bien été envoyé.
+                    </div>
+    
+                    <!-- Formulaire Bootstrap -->
+                    <form id="formContact" class="card border-0 shadow-sm p-4">
+                        <div class="mb-3">
+                            <label for="nom" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="nom" placeholder="Votre nom" required />
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Adresse email</label>
+                            <input type="email" class="form-control" id="email" placeholder="vous@exemple.com" required />
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Votre message</label>
+                            <textarea class="form-control" id="message" rows="4" placeholder="Décrivez votre circuit..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bi bi-send"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer -->
+        <section>
+            <footer class="bg-dark text-light pt-5 pb-4">
+                <div class="container-fluid px-md-5">
+        
+                    <!-- Partie Haute : Logo, Navigation, et Newsletter -->
+                    <div class="row g-4 border-bottom border-secondary pb-5">
+        
+                        <!-- Colonne 1 : Identité de marque -->
+                        <div class="col-lg-4 col-md-6">
+                            <a class="navbar-brand d-flex align-items-center gap-2">
+                                <img src="Images/Logo final.png" width="150 px" height="px-2"></i>
+                                <!--CIV TOURS-->
+                            </a>
+                            <p class="text-white-50">Voyagez l'esprit léger, nous faisons le reste.</p>
+                            <!-- Icônes Réseaux Sociaux -->
+                            <div class="d-flex gap-3 mt-3">
+                                <a href="#" class="text-muted text-decoration-none"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="text-muted text-decoration-none"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="text-muted text-decoration-none"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="text-muted text-decoration-none"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+        
+                        <!-- Colonne 2 : Liens de Navigation rapides -->
+                        <div class="col-lg-2 col-md-6 col-6">
+                            <h6 class="text-uppercase fw-semibold mb-3 text-white">Services</h6>
+                            <ul class="list-unstyled text-muted small d-flex flex-column gap-2">
+                                <li><a href="#Destination" class="text-reset text-decoration-none">Destinations</a></li>
+                                <li><a href="#Circuit" class="text-reset text-decoration-none">Circuits</a></li>
+                            </ul>
+                        </div>
+        
+                        <!-- Colonne 3 : Liens Entreprise -->
+                        <div class="col-lg-2 col-md-6 col-6">
+                            <h6 class="text-uppercase fw-semibold mb-3 text-white">CIV TOURS</h6>
+                            <ul class="list-unstyled text-muted small d-flex flex-column gap-2">
+                                <li><a href="#" class="text-reset text-decoration-none">Accueil</a></li>
+                                <li><a href="#contact" class="text-reset text-decoration-none">Contact</a></li>
+                            </ul>
+                        </div>
+        
+                        <!-- Colonne 4 : Newsletter intégrée -->
+                        <div class="col-lg-4 col-md-6">
+                            <h6 class="text-uppercase fw-semibold mb-3 text-white">Restez informé</h6>
+                            <p class="text-muted small mb-3">Inscrivez-vous à notre newsletter pour recevoir nos actualités.</p>
+                            <form class="input-group">
+                                <input type="email" class="form-control form-control-sm bg-secondary text-white border-0"
+                                    placeholder="Votre email" required>
+                                <button class="btn btn-primary btn-sm" type="submit">S'abonner</button>
+                            </form>
+                        </div>
+        
+                    </div>
+        
+                    <!-- Partie Basse : Mentions Légales et Copyright -->
+                    <div class="row pt-4 text-muted small">
+                        <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">
+                            <p class="mb-0">&copy; 2026 CIV TOURS. Tous droits réservés.</p>
+                        </div>
+                        <div class="col-md-6 text-center text-md-end">
+                            <ul class="list-inline mb-0">
+                                <li class="list-inline-item"><a href="#" class="text-reset text-decoration-none me-3">Mentions
+                                        légales</a></li>
+                                <li class="list-inline-item"><a href="#"
+                                        class="text-reset text-decoration-none">Confidentialité</a></li>
+                            </ul>
+                        </div>
+                    </div>
+        
+                </div>
+            </footer>
+
+    </section>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script> 
+</body>
+
+</html>

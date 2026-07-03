@@ -1,0 +1,105 @@
+.navbar,
+.bg-dark {
+    background-color: rgb(247, 209, 138) !important;
+    /* Couleur de fond rgb(181, 233, 181)*/
+    /*padding-bottom: 10 px*/
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    /* Taille de la police */
+    color: #fff;
+    /* Couleur du texte */
+}
+
+.navbar-brand img {
+    margin-right: 10px;
+    /* Espacement entre l'image et le texte */
+}
+
+.navbar-nav .nav-link {
+    color: #fff;
+    /* Couleur des liens */
+    margin: 0 15px;
+    /* Espacement entre les liens */
+    transition: color 0.3s;
+    /* Effet de transition */
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffd700;
+    /* Couleur au survol */
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5);
+    /* Couleur de la bordure du bouton */
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='rgba(255, 255, 255, 0.5)' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255, 255, 255, 0.5)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+    /* Couleur de l'icône */
+}
+
+
+.hero {
+    background-image: url('Images/Hero.jpg');
+    height: 800px;
+    background-size: cover;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    /*utiliser avec display flex pour disposer les éléments au milieu du conteneur*/
+    /*padding-bottom: 10 px;*/
+}
+
+/* Effet de survol sur les cards (BONUS : micro-interaction) */
+.card-hover {
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .12);
+}
+
+
+/* Carte tarif mise en avant */
+.pricing-featured {
+    border: 2px solid var(--nt-primary);
+    box-shadow: 0 1rem 2.5rem rgba(21, 94, 99, .18);
+}
+
+/* Images et vidéo contenues dans les accordéons */
+.image-container,
+.video-container {
+    overflow: hidden !important; /* Pour éviter que le conteneur ne se rétrécisse */
+    display: inline-flex
+}
+
+.image-container img {
+    float: left; /* Permet aux images de s'aligner à gauche */
+    width: 50%;
+    height: 300px;
+    margin-right: 10px;
+    /* Espacement entre les images */
+}
+
+/*Fond de page*/
+.container {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+}
+
+.containerAccordeon {
+    background-color: rgb(247, 173, 36);
+    color: #ffffff;
+}
+
+/*.btn {
+    background-color: green;
+}*/
+
